@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="black" stroke-width="2">
+  <!-- Card frame -->
+  <rect x="10" y="10" width="80" height="80" rx="4" fill="white" stroke-width="3"/>
+  <!-- Inner border -->
+  <rect x="14" y="14" width="72" height="72" rx="2" stroke-width="1"/>
+  <!-- Image placeholder -->
+  <rect x="18" y="18" width="64" height="40" stroke-dasharray="4"/>
+  <!-- Lines for content -->
+  <line x1="18" y1="68" x2="82" y2="68" stroke-width="2"/>
+  <line x1="18" y1="76" x2="60" y2="76" stroke-width="2"/>
+</svg>

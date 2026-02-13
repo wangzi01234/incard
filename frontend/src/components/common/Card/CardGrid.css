@@ -1,0 +1,28 @@
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--card-width), 1fr));
+  gap: var(--space-8);
+  padding: var(--space-4);
+}
+
+.card-grid-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-16);
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+}
+
+.loading {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-16);
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

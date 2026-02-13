@@ -1,0 +1,41 @@
+.error-boundary {
+  padding: var(--space-8);
+  border: var(--border-thick) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  box-shadow: var(--shadow-lg);
+}
+
+.error-boundary h2 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-black);
+  margin-bottom: var(--space-4);
+}
+
+.error-boundary details {
+  margin-top: var(--space-4);
+}
+
+.error-boundary summary {
+  cursor: pointer;
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  color: var(--color-text);
+  padding: var(--space-2);
+  border: var(--border-medium) solid var(--color-black);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.error-boundary pre {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  border: var(--border-medium) solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  background: var(--color-gray-50);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  overflow-x: auto;
+}
